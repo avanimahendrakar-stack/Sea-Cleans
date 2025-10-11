@@ -1,0 +1,20 @@
+/* Oceanic theme tweaks &amp; micro-interactions (avoid transition: all) */
+.hero .btn {
+  transition-property: background-color, color, border-color, box-shadow;
+  transition-duration: 200ms;
+}
+
+/* Typography: use Inter/Space Grotesk if loaded via index.css */
+.font-display {
+  font-family: "Space Grotesk", Inter, ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, "Noto Sans", "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+}
+
+/* Remove CRA default center align rule */
+.App {
+  text-align: left;
+}
+
+/* Card ring subtle */
+.card-ring {
+  box-shadow: 0 10px 30px rgba(13, 148, 136, 0.08);
+}
