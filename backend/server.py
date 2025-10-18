@@ -20,20 +20,9 @@ import cv2
 import base64
 
 ROOT_DIR = Path(__file__).parent
+load_dotenv(ROOT_DIR / '.env')
 
-# Load environment variables from .env file
-load_dotenv()
-
-# Get API keys from environment variables
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY")
-OPENAI_API_KEY = os.getenv("OPENAI_API_KEY")
-os.environ["MONGO_URL"] = "mongodb://localhost:27017"
-os.environ["DB_NAME"] = "test_database"
-os.environ["CORS_ORIGINS"] = "*"
-
-print("Starting SeaClean Vision API with embedded API keys...")
-
-# MongoDB connection
+# MongoDB connection (MUST use env vars)
 mongo_url = os.environ['MONGO_URL']
 client = AsyncIOMotorClient(mongo_url)
 db = client[os.environ['DB_NAME']]

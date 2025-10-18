@@ -26,14 +26,11 @@ const Hero = () => {
               SeaClean Vision
             </h1>
             <p className="mt-4 text-lg md:text-xl text-slate-700 max-w-2xl">
-              Detect and label marine waste in images and videos — bottles, bags, cans, nets, buoys and more. Built for accuracy and speed.
+              Detect and label marine waste in images — bottles, bags, cans, nets, buoys and more. Built for accuracy and speed.
             </p>
             <div className="mt-6 flex gap-3">
               <a href="#detector" data-testid="get-started-btn">
                 <Button className="rounded-full bg-teal-600 hover:bg-teal-700 text-white px-6 py-2" data-testid="hero-get-started-button">Get Started</Button>
-              </a>
-              <a href="#dataset">
-                <Button variant="outline" className="rounded-full" data-testid="hero-build-dataset-button">Build Dataset</Button>
               </a>
             </div>
           </div>
@@ -392,8 +389,6 @@ const Home = () => {
     <div>
       <Hero />
       <Detector />
-      <VideoAnalyzer />
-      <DatasetBuilder />
     </div>
   );
 };
@@ -407,8 +402,6 @@ function App() {
             <Link to="/" className="font-display text-xl text-teal-900" data-testid="nav-brand">SeaClean Vision</Link>
             <nav className="hidden md:flex items-center gap-6 text-slate-700">
               <a href="#detector" className="hover:text-teal-700" data-testid="nav-detector">Detector</a>
-              <a href="#video" className="hover:text-teal-700" data-testid="nav-video">Video</a>
-              <a href="#dataset" className="hover:text-teal-700" data-testid="nav-dataset">Dataset</a>
             </nav>
           </div>
         </header>
